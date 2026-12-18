@@ -50,7 +50,7 @@ cifar100
 --target_label
 0
 --poison_ratio_target
-200
+300
 --sur_epochs
 200
 --trig_steps
